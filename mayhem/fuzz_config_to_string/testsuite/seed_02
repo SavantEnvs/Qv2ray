@@ -1,0 +1,1 @@
+{"outbounds": [{"protocol": "vmess", "settings": {"vnext": [{"address": "::1", "port": 1, "users": [{"id": "40980939-f6bd-4b17-ad26-c2aed2f1b3fc"}]}]}, "streamSettings": {"network": "http", "security": "xtls", "xtlsSettings": {"serverName": "b"}, "httpSettings": {"path": "/", "host": ["h"]}}}]}

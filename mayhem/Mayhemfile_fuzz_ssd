@@ -1,0 +1,11 @@
+project: savantenvs/Qv2ray
+target: fuzz_ssd
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ssd/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ssd
+    libfuzzer: true
+    timeout: 5

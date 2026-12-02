@@ -1,0 +1,1 @@
+{"outbounds": [{"protocol": "vmess", "settings": {"vnext": [{"address": "1.2.3.4", "port": 443, "users": [{"id": "40980939-f6bd-4b17-ad26-c2aed2f1b3fc", "alterId": 0, "security": "auto"}]}]}, "streamSettings": {"network": "ws", "security": "tls", "tlsSettings": {"serverName": "a.com"}, "wsSettings": {"path": "/ws", "headers": {"Host": "a.com"}}}}]}

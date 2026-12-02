@@ -1,0 +1,11 @@
+project: savantenvs/Qv2ray
+target: fuzz_vless
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vless/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_vless
+    libfuzzer: true
+    timeout: 5

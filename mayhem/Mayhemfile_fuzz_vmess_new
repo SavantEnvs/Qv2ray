@@ -1,0 +1,12 @@
+project: savantenvs/Qv2ray
+target: fuzz_vmess_new
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vmess_new/testsuite
+
+# One input per process: vmess_new::Deserialize's static lambda dangles after its first call
+# (mayhem/harnesses/fuzz_vmess_new.cpp), so this is a file-input target, not a libFuzzer loop.
+cmds:
+  - cmd: /mayhem/fuzz_vmess_new @@
+    timeout: 5
